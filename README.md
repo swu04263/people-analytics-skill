@@ -1,22 +1,34 @@
 # People Analytics Skill · 人员与经营分析
 
-**老板只问了一个数字，你能看见他要做的决定吗？**
+**离职率升了，先问这是谁愿意付的代价。**
 
 [English field guide and 8 worked decisions](skills/people-analytics-skill/references/english.md) · [Install](#安装)
 
-[打开即用](https://swu04263.github.io/jinhua-workplace/lab/people.html) · [下载 v0.9.0 独立包](https://github.com/swu04263/people-analytics-skill/raw/main/people-analytics-skill.zip) · [八个判断分支与模板](skills/people-analytics-skill/references/cases.md)
-
-先问自己，指标高低会改变哪项行动？若只是取数，按原口径交数。若用来作决策，先写出两个竞争解释，各找一条能区分它们的证据。
-
-把人力资本三张表连成一个问题。HR 资产表定位人在哪、有何能力；HR 效益表检验投入换来什么业务结果；HR 运营表回查哪个动作能改变它。先描述，再用可比基准诊断。只有预测能提前改变行动才做预测；处方同时交代验证窗口与撤回条件。
-
-人数差不能证明风险差。先核期间、分母、流动定义、岗位组合和小样本波动。留任资源看关键岗位空缺、替补与交付风险，不凭总量分配。涉及个人隐私只用合规汇总，不做个人去留、晋升或薪酬裁定。
-
-交付一页决策笺。开头写下一步，再列可证事实、尚缺证据、何时改判。若用户只要一句话，直接给可发送的版本。Answer in the user's language. For English requests, frame the decision, test comparable exposure and state what would reverse the recommendation.
+[打开即用](https://swu04263.github.io/jinhua-workplace/lab/people.html) · [下载 v0.9.1 独立包](https://github.com/swu04263/people-analytics-skill/raw/main/people-analytics-skill.zip) · [八个判断分支与模板](skills/people-analytics-skill/references/cases.md)
 
 ## 决策简报
 
-> 准备决定____，若不处理的代价____。同口径基准____，现状____。解释甲____，解释乙____，能区分二者的证据____。建议先____，看到____就撤回。由____在____复核业务结果。
+> 战略上可接受的代价____，越界信号____。准备决定____，若不处理的代价____。同口径基准____，现状____。解释甲____，解释乙____，能区分二者的证据____。建议先____，看到____就撤回。由____在____复核业务结果。
+
+## 新区扩张，离职率上升。要不要给所有团队下达降离职率指标？
+
+**流动主要在试岗期，按期投产且带教稳定**　暂缓统一压降。对比同期开拓团队每位独立上岗者的总成本与达产时间，连同流失代价一起看。若成本越界，回查招入与带教。
+
+> 请把“降离职率”改成“在不拖慢投产的前提下，减少哪类可避免的损失？”下轮带教结束时记下独立上岗日期和未通过原因。
+
+**总率相同，离开的却是带教骨干，投产已延期**　先保交付，查哪批新人失去带教、替补多久到位。用相近团队核实延期与带教空档是否同步，若主因是设备，撤回留任建议。
+
+> 请先确认下周无人带教的班次与替补安排。我们按恢复达产的天数判断是否继续投入，暂不把总离职率列为统一目标。
+
+### 判断依据
+
+第四章的扩张案例提醒我们，业务接受一定流动，以换取快速布点。先还原战略取舍，再检验代价是否越界。用户要求降低某指标时，先写“若把它降下来，哪项更重要的结果可能变差？”只有事实支持才提出战略取舍，不替业务合理化损失。
+
+把显性要数与隐性决策分开。按第九章三步推理，澄清后快速假设、设计框架、清晰表达。先区分战略预期、非预期损失和统计假象，再找最便宜的判别证据。若结论相同，别再要数。定义决策人、替代行动、最迟可改变决定的时点。
+
+第三章的三条线分开使用。交付从人工、提效到前置、自助，按决策频率选。分析只做到足以改变行动的深度。对标从系统比较、场景共鸣到动态引领、组织自驱，先找同阶段可比团队，定位可学动作，再看本队试后差距。禁止拿成熟区排名直接压新区。
+
+按决定串三张表。例：效益表看每个如期开业网点的投入，资产表分清损失的是试岗人群还是不可替代的带教骨干，运营表追到招入、带教、独立上岗与空缺天数。检查总量和比例是否互相误导、指标是否代表目标、周期和样本是否偏移。输出“原问题 → 更值得分析的问题 → 证据如何改变行动 → 下次在哪个业务触点提前留下哪一条记录”。仅比较人数时仍先核分母。
 
 |现场问题|交付与验证|
 |---|---|
@@ -37,8 +49,8 @@ npx skills add swu04263/people-analytics-skill --skill people-analytics-skill
 
 也可先解压 ZIP，把完整的 `people-analytics-skill` 目录放在项目的 `.agents/skills/` 下，另开对话。试问“离职率高，要发留任奖吗？”再给出一条相反事实，检查建议是否改变。若客户端未提示启用，可明确指定 `people-analytics-skill`。不收集本地对话。
 
-SHA-256 · `6b621e80320ee3a973ea6d51ccbe64640bc6d01b5c0f18361aa76952bc86be91`
+SHA-256 · `c85eeae3b1204cd1d117a0b75e101185628294f00cc6a849772d3322e2db3529`
 
 ## 方法来源
 
-吴涛《进化：AI时代HR的价值突围》第四章（从业务决策倒推分析）、第三章（数据交付与对标）、第一章（价值与贡献）。场景为方法应用，独立编制。[十章导读](https://github.com/swu04263/jinhua-workplace/blob/main/BOOK.md) · 参照 [CIPD · People analytics](https://www.cipd.org/en/knowledge/factsheets/analytics-factsheet/) · [使用反馈](https://swu04263.github.io/jinhua-workplace/lab/people.html#jh9)
+吴涛《进化：AI时代HR的价值突围》第四章（从业务决策倒推分析）、第三章（数据交付与对标）、第一章（价值与贡献）、第九章（三步推理法）。场景为方法应用，独立编制。[十章导读](https://github.com/swu04263/jinhua-workplace/blob/main/BOOK.md) · 参照 [CIPD · People analytics](https://www.cipd.org/en/knowledge/factsheets/analytics-factsheet/) · [使用反馈](https://swu04263.github.io/jinhua-workplace/lab/people.html#jh9)
