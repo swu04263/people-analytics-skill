@@ -1,0 +1,22 @@
+name: Release v0.9.1
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-091.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'swu04263/people-analytics-skill'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify pinned archive and publish v0.9.1
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          gh api "repos/$GITHUB_REPOSITORY/contents/people-analytics-skill.zip?ref=$GITHUB_SHA" --jq .content | base64 --decode > people-analytics-skill.zip
+          echo 'd097b02f34e5a67dfc4d7da361358034af90e88088fea705fc54e2879f4a3d6f  people-analytics-skill.zip' | sha256sum -c -
+          unzip -t people-analytics-skill.zip
+          gh release create v0.9.1 people-analytics-skill.zip --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title 'v0.9.1 · People Analytics Skill · 从战略取舍到经营决策' --notes '[打开即用](https://swu04263.github.io/jinhua-workplace/lab/people.html) · 同一个问题，改变一条事实，检验行动是否随之改变。下载下方 people-analytics-skill.zip，解压后将完整技能目录放入项目的 `.agents/skills/`。请用脱敏信息。'
+          gh release view v0.9.1 --repo "$GITHUB_REPOSITORY" --json isDraft,tagName,url,assets --jq '[.isDraft,.tagName,.url,.assets[0].name,.assets[0].digest] | @tsv'
