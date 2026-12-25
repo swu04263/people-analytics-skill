@@ -1,0 +1,18 @@
+# People Analytics Skill · Field guide
+
+Start with the decision and what would change it. Use aggregate, authorized data. State the observation window, population at risk and denominator before comparing rates. A headcount is a stock, exits are a flow. A rate alone does not establish impact.
+
+| Decision | Minimum comparison | When to change course |
+|---|---|---|
+| Retention budget | Voluntary exits per average headcount in comparable roles | Prioritize operational exposure if successors can cover only one unit. |
+| Add staff | Demand by shift × net handling time against usable capacity | If backlogs form only at approval, test delegated authority first. |
+| Hiring speed | Median and tail by level and location, including open roles separately | Align the start event before ranking. |
+| Engagement | Coverage and shift mix, suppressing small groups | Check scheduling before attributing a score to managers. |
+| Productivity | Quality-adjusted output per total labor hour | Add contractors if work moved off payroll. |
+| Training | First independent resolution in equally difficult cases | Do not attribute changes to training if the case mix shifted. |
+| Reporting | Delivery timestamp vs decision timestamp | If decisions precede the report, move the trigger. |
+| Overtime | Peak volume, rework and batch arrivals | Try smoothing releases before hiring. |
+
+Example with invented figures. Six exits among 120 average employees and four among 40 give 5% and 10% over the same period. The higher count and higher rate point in opposite directions. Before allocating funds, verify vacancy days, critical coverage and whether the cause is addressable.
+
+Decision memo · We need to choose ____ by ____. The comparable baseline is ____. Evidence supports ____ but could also reflect ____. Try ____ in one unit. Reverse if ____. Owner and review date ____.
