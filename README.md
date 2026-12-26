@@ -4,7 +4,9 @@
 
 ## English preview
 
-[Download the English ZIP](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4-en.1/people-analytics-en.zip) · [Explore the English source](previews/people-analytics-en)
+Based on Steven Wu’s *Evolution: How HR Breaks through in the Age of AI*.
+
+[Download the English ZIP](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4-en.2/people-analytics-en.zip) · [Explore the English source](previews/people-analytics-en)
 
 Upload the ZIP without extracting it in [ChatGPT Skills](https://chatgpt.com/skills). In a new regular chat outside a project, use **+** to select **people analytics en** before your first question. Follow up directly. The Chinese edition appears as **people analytics skill**.
 
