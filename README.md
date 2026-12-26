@@ -1,16 +1,22 @@
-# People Analytics Skill · 人员与经营分析
+# 人力资本分析助手 · People Analytics Assistant
 
-**离职率升了，先问这是谁愿意付的代价。**
+[中文案例与安装](https://swu04263.github.io/jinhua-workplace/people/) · [English examples and installation](https://swu04263.github.io/jinhua-workplace/en/)
 
-[English field guide and 8 worked decisions](skills/people-analytics-skill/references/english.md) · [Install](#安装)
+## English preview
 
-[打开即用](https://swu04263.github.io/jinhua-workplace/lab/people.html) · [下载 v0.9.1 独立包](https://github.com/swu04263/people-analytics-skill/raw/main/people-analytics-skill.zip) · [八个判断分支与模板](skills/people-analytics-skill/references/cases.md)
+[Download the English ZIP](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4-en.1/people-analytics-en.zip) · [Explore the English source](previews/people-analytics-en)
 
-## RC4 体验版
+Upload the ZIP without extracting it in [ChatGPT Skills](https://chatgpt.com/skills). In a new regular chat outside a project, use **+** to select **people analytics en** before your first question. Follow up directly. The Chinese edition appears as **people analytics skill**.
+
+Ask about a workforce decision involving staffing, payroll, attrition or AI adoption. Use de-identified figures and add a real constraint in your next message. Upload availability depends on your workspace.
+
+<a id="rc4-体验版"></a>
+
+## 人力资本分析助手 · 中文体验版
 
 **首次使用，请在 ChatGPT 新聊天中主动选择 `people analytics skill`。** 只安装、直接提问可能不会触发。
 
-[下载 RC4 安装包](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4/people-analytics-skill-v0.10.0-rc.4.zip) · [完整说明与体验示例](https://github.com/swu04263/people-analytics-skill/releases/tag/v0.10.0-rc.4) · [反馈体验](https://github.com/swu04263/people-analytics-skill/issues/new?title=RC4%20%E4%BD%93%E9%AA%8C%E5%8F%8D%E9%A6%88)
+[下载中文安装包](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4/people-analytics-skill-v0.10.0-rc.4.zip) · [完整说明与体验示例](https://github.com/swu04263/people-analytics-skill/releases/tag/v0.10.0-rc.4) · [反馈体验](https://github.com/swu04263/people-analytics-skill/issues/new?title=%E4%BD%93%E9%AA%8C%E5%8F%8D%E9%A6%88)
 
 1. 打开 [ChatGPT 技能目录](https://chatgpt.com/skills)，选择「添加技能」→「从电脑上传」，直接上传上方 ZIP，确认已安装。
 2. 在项目外打开普通新聊天，点击输入框旁的「＋」，搜索并选中 `people analytics skill`。看到技能名称后，再说你想解决的问题。
@@ -18,7 +24,7 @@
 
 请使用脱敏信息。公开反馈时，欢迎说说哪条建议改变了你的行动，或哪一步没能帮上忙。
 
-**ChatGPT preview** — Upload the RC4 ZIP under Skills. In a regular new chat outside projects, select `people analytics skill` from the **+** menu before asking your first question.
+
 
 ## 决策简报
 
@@ -59,7 +65,7 @@
 
 ## 安装
 
-以下命令安装 **v0.9.1 正式版**。体验 RC4 请使用上方的[独立安装包](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4/people-analytics-skill-v0.10.0-rc.4.zip)。
+以下命令安装 **v0.9.1 正式版**。体验中文版 请使用上方的[独立安装包](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4/people-analytics-skill-v0.10.0-rc.4.zip)。
 
 ```bash
 npx skills add swu04263/people-analytics-skill --skill people-analytics-skill
