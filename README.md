@@ -4,9 +4,11 @@
 
 ## English preview
 
+Get a usable answer first. Ask for another case, make a call, and test your own rule against a counterexample.
+
 Based on Steven Wu’s *Evolution: How HR Breaks through in the Age of AI*.
 
-[Download the English ZIP](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4-en.2/people-analytics-en.zip) · [Explore the English source](previews/people-analytics-en)
+[Download the English ZIP](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4-practice.3/people-analytics-en.zip) · [Explore the English source](previews/people-analytics-en)
 
 Upload the ZIP without extracting it in [ChatGPT Skills](https://chatgpt.com/skills). In a new regular chat outside a project, use **+** to select **people analytics en** before your first question. Follow up directly. The Chinese edition appears as **people analytics skill**.
 
@@ -16,9 +18,13 @@ Ask about a workforce decision involving staffing, payroll, attrition or AI adop
 
 ## 人力资本分析助手 · 中文体验版
 
+先拿到可以直接用的建议。想深入时，可以说“换个场景让我试试，等我判断后，再举一个反例检验我的规则”。
+
+[中文体验版源码](previews/people-analytics-skill) · [双语版本说明](https://github.com/swu04263/people-analytics-skill/releases/tag/v0.10.0-rc.4-practice.3)
+
 **首次使用，请在 ChatGPT 新聊天中主动选择 `people analytics skill`。** 只安装、直接提问可能不会触发。
 
-[下载中文安装包](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4/people-analytics-skill-v0.10.0-rc.4.zip) · [完整说明与体验示例](https://github.com/swu04263/people-analytics-skill/releases/tag/v0.10.0-rc.4) · [反馈体验](https://github.com/swu04263/people-analytics-skill/issues/new?title=%E4%BD%93%E9%AA%8C%E5%8F%8D%E9%A6%88)
+[下载中文安装包](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4-practice.3/people-analytics-skill.zip) · [完整说明与体验示例](https://github.com/swu04263/people-analytics-skill/releases/tag/v0.10.0-rc.4-practice.3) · [反馈体验](https://github.com/swu04263/people-analytics-skill/issues/new?title=%E4%BD%93%E9%AA%8C%E5%8F%8D%E9%A6%88)
 
 1. 打开 [ChatGPT 技能目录](https://chatgpt.com/skills)，选择「添加技能」→「从电脑上传」，直接上传上方 ZIP，确认已安装。
 2. 在项目外打开普通新聊天，点击输入框旁的「＋」，搜索并选中 `people analytics skill`。看到技能名称后，再说你想解决的问题。
@@ -67,7 +73,7 @@ Ask about a workforce decision involving staffing, payroll, attrition or AI adop
 
 ## 安装
 
-以下命令安装 **v0.9.1 正式版**。体验中文版 请使用上方的[独立安装包](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4/people-analytics-skill-v0.10.0-rc.4.zip)。
+以下命令安装 **v0.9.1 正式版**。体验中文版 请使用上方的[独立安装包](https://github.com/swu04263/people-analytics-skill/releases/download/v0.10.0-rc.4-practice.3/people-analytics-skill.zip)。
 
 ```bash
 npx skills add swu04263/people-analytics-skill --skill people-analytics-skill

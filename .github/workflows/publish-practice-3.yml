@@ -1,0 +1,35 @@
+name: Publish bilingual practice preview
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/publish-practice-3.yml']
+permissions:
+  contents: write
+jobs:
+  release:
+    if: github.repository == 'swu04263/people-analytics-skill'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check both packages, release once, and verify public assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: v0.10.0-rc.4-practice.3
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/tarball/$GITHUB_SHA" > source.tar.gz
+          mkdir source
+          tar xzf source.tar.gz -C source --strip-components=1
+          cd source/previews
+          echo '4138ebd35493c6631ca9b23901d3db65fe5d6dcfac4f2754d63321d3e31dda69  people-analytics-skill.zip' > checks
+          echo 'b0d2ba99092572931ca8c533a2b89f0c6bc3e96d45e686ee5800048a686c60bd  people-analytics-en.zip' >> checks
+          sha256sum -c checks
+          for package in people-analytics-skill people-analytics-en; do
+            unzip -q "$package.zip" -d unpacked
+            diff -r "$package" "unpacked/$package"
+          done
+          gh release create "$TAG" people-analytics-skill.zip people-analytics-en.zip --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false --title 'People Analytics Assistant · 人力资本分析助手 · Practice preview 3' --notes-file RELEASE.md
+          mkdir public
+          gh release download "$TAG" --repo "$GITHUB_REPOSITORY" --pattern '*.zip' --dir public
+          (cd public && sha256sum -c ../checks)
+          gh release view "$TAG" --repo "$GITHUB_REPOSITORY" --json url,isDraft,isPrerelease,assets --jq '[.url,.isDraft,.isPrerelease,.assets[].digest]'
