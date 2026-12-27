@@ -1,5 +1,7 @@
 # 人力资本分析助手 · People Analytics Assistant
 
+[四款助手](https://swu04263.github.io/jinhua-workplace/lab/) · [All four assistants](https://swu04263.github.io/jinhua-workplace/en/lab/)
+
 [中文案例与安装](https://swu04263.github.io/jinhua-workplace/people/) · [English examples and installation](https://swu04263.github.io/jinhua-workplace/en/)
 
 ## English preview
